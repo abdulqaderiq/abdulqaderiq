@@ -2,7 +2,7 @@
 
 # Abdulqader Al-Obaidi 👋
 
-**AI & Automation Engineer | Medical Instrumentation Engineering Student**
+**AI & Automation Engineer | Medical Instrumentation Engineering Graduate**
 
 📍 Baghdad, Iraq · [LinkedIn](https://www.linkedin.com/in/abdulqader-al-obaidi-54377b446/)
 
@@ -10,7 +10,7 @@
 
 ## About me
 
-I'm a fourth-year Medical Instrumentation Engineering Technology student at Al-Bayan University. I focus on AI agents, prompt engineering, and workflow automation with n8n. I also work with Python and run AI models locally.
+I'm a Medical Instrumentation Engineering Technology graduate of Al-Bayan University. I focus on AI agents, prompt engineering, and workflow automation with n8n. I also work with Python and run AI models locally.
 
 Through freelance technical and digital services, I've gained experience in computer hardware and software troubleshooting, web page management, digital promotion, and video editing. I have also completed practical training with CBC analyzers.
 
@@ -28,7 +28,7 @@ Python · n8n · Codex · Claude · Gemini · Kimi · DeepSeek · OpenCode
 ## Education
 
 **Medical Instrumentation Engineering Technology**  
-Al-Bayan University · Fourth-year student
+Al-Bayan University · Graduate
 
 ## Connect
 
